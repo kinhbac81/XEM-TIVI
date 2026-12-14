@@ -120,8 +120,6 @@ http://dv.myddns.me:8183/udp/225.1.2.233:30120
 
 ----------VTVCAB SCTV____________________-----------
 #EXTINF:0, On Sports 50fps
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#EXTVLCOPT:network-caching=1000
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM2/THETHAO_HD/manifest.mpd
 #EXTINF:0, On Sports + 50fps
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
